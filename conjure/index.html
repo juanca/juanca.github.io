@@ -3,33 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Conjure — Claude Code AI Agents for Apple Vision Pro</title>
+    <title>Conjure: Voice AI Agents for Apple Vision Pro</title>
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="canonical" href="https://juanca.github.io/conjure/">
-    <meta name="description" content="Conjure brings Claude Code to Apple Vision Pro. Spawn voice-controlled AI agents, run code, and manage multi-agent workflows in spatial computing.">
+    <meta name="description" content="Conjure puts AI coding agents in your space on Apple Vision Pro. Spawn multiple agents, talk to them with your voice, and watch them work.">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://juanca.github.io/conjure/">
-    <meta property="og:title" content="Conjure — Claude Code AI Agents for Apple Vision Pro">
-    <meta property="og:description" content="Conjure brings Claude Code to Apple Vision Pro. Spawn voice-controlled AI agents, run code, and manage multi-agent workflows in spatial computing.">
-    <meta property="og:image" content="https://juanca.github.io/conjure/screenshots/multi-agent-quad.png">
+    <meta property="og:title" content="Conjure: Voice AI Agents for Apple Vision Pro">
+    <meta property="og:description" content="Conjure puts AI coding agents in your space on Apple Vision Pro. Spawn multiple agents, talk to them with your voice, and watch them work.">
+    <meta property="og:image" content="https://juanca.github.io/conjure/screenshots/agent-response.png">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Conjure — Claude Code AI Agents for Apple Vision Pro">
-    <meta name="twitter:description" content="Conjure brings Claude Code to Apple Vision Pro. Spawn voice-controlled AI agents, run code, and manage multi-agent workflows in spatial computing.">
-    <meta name="twitter:image" content="https://juanca.github.io/conjure/screenshots/multi-agent-quad.png">
+    <meta name="twitter:title" content="Conjure: Voice AI Agents for Apple Vision Pro">
+    <meta name="twitter:description" content="Conjure puts AI coding agents in your space on Apple Vision Pro. Spawn multiple agents, talk to them with your voice, and watch them work.">
+    <meta name="twitter:image" content="https://juanca.github.io/conjure/screenshots/agent-response.png">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Conjure",
+        "name": "Conjure: Voice AI Agents",
         "operatingSystem": "visionOS",
         "applicationCategory": "DeveloperApplication",
         "applicationSubCategory": "Productivity",
@@ -40,8 +40,8 @@
         },
         "url": "https://juanca.github.io/conjure/",
         "downloadUrl": "https://apps.apple.com/us/app/conjure-for-vision-pro/id6761809844",
-        "description": "Conjure brings Claude Code to Apple Vision Pro. Spawn voice-controlled AI agents, run code, and manage multi-agent workflows in spatial computing.",
-        "screenshot": "https://juanca.github.io/conjure/screenshots/multi-agent-quad.png"
+        "description": "Conjure puts AI coding agents in your space on Apple Vision Pro. Spawn multiple agents, talk to them with your voice, and watch them work.",
+        "screenshot": "https://juanca.github.io/conjure/screenshots/agent-response.png"
     }
     </script>
     <style>
@@ -390,6 +390,7 @@
             .bridge-grid { grid-template-columns: 1fr; }
             footer { flex-direction: column; gap: 8px; }
         }
+        .api-note { max-width: 720px; margin: 0 auto; padding: 0 24px 40px; text-align: center; color: var(--text-secondary); font-size: 0.85em; }
     </style>
 </head>
 <body>
@@ -398,7 +399,7 @@
     <div class="hero">
         <span class="hero-badge">Apple Vision Pro</span>
         <h1>Conjure</h1>
-        <p>AI agents at your command. Spawn Claude-powered agents, talk to them with your voice, and watch them work in real-time in your spatial environment.</p>
+        <p>AI agents at your command. Spawn multiple agents, talk to them with your voice, and watch them work in real-time in your spatial environment.</p>
         <div class="hero-actions">
             <a href="https://apps.apple.com/us/app/conjure-for-vision-pro/id6761809844" class="btn btn-primary">
                 Download on the App Store
@@ -413,7 +414,7 @@
     </div>
 
     <div class="hero-image">
-        <img src="screenshots/multi-agent-quad.png" alt="Four AI agents running simultaneously on Apple Vision Pro in a spatial layout">
+        <img src="screenshots/agent-response.png" alt="A Conjure agent window on Apple Vision Pro, showing the commands it ran and its reply">
     </div>
 
     <!-- Features -->
@@ -441,17 +442,17 @@
             <div class="feature-card">
                 <div class="feature-icon">&#9729;</div>
                 <h3>Cloud mode</h3>
-                <p>Call the Anthropic API directly from Vision Pro. No Mac needed — just paste your API key and go.</p>
+                <p>Runs directly from Vision Pro with your own API key. No Mac needed — just paste your key and go.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">&#128187;</div>
                 <h3>Mac mode</h3>
-                <p>Connect to your Mac via the Conjure Bridge for full Claude Code access — read files, write code, run commands.</p>
+                <p>Connect to your Mac via the Conjure Bridge so agents can work there — read files, write code, run commands.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">&#128274;</div>
                 <h3>Private &amp; secure</h3>
-                <p>API keys in Keychain. TLS encryption. PIN-based pairing. No telemetry. Everything stays on your devices.</p>
+                <p>API keys in Keychain. TLS encryption. PIN-based pairing. No telemetry. Nothing is sent to us.</p>
             </div>
         </div>
     </div>
@@ -461,20 +462,12 @@
         <h2>In action</h2>
         <div class="screenshot-grid">
             <div class="screenshot-item">
-                <img src="screenshots/dashboard-agents-list.png" alt="Dashboard showing four agents with status and cost tracking">
-                <span class="screenshot-caption">Dashboard with agent status, costs, and bridge log</span>
-            </div>
-            <div class="screenshot-item">
-                <img src="screenshots/agent-response.png" alt="Agent providing a detailed response with tool use visible">
-                <span class="screenshot-caption">Agent using tools and responding with structured output</span>
-            </div>
-            <div class="screenshot-item">
                 <img src="screenshots/agent-thinking.png" alt="Agent thinking while processing a queued voice message">
                 <span class="screenshot-caption">Voice message queued while agent is thinking</span>
             </div>
             <div class="screenshot-item">
-                <img src="screenshots/multi-agent-duo.png" alt="Two agent windows side by side working on different tasks">
-                <span class="screenshot-caption">Two agents working on different tasks simultaneously</span>
+                <img src="screenshots/agent-tool-use.png" alt="Agent finding and opening a project from a spoken request">
+                <span class="screenshot-caption">Agent finding a project from a spoken request</span>
             </div>
             <div class="screenshot-item wide">
                 <img src="screenshots/agent-code-gen.png" alt="Agent generating code with file reads and writes visible">
@@ -490,17 +483,17 @@
             <div class="mode-card mode-cloud">
                 <span class="mode-label">Cloud</span>
                 <h3>Direct API</h3>
-                <p>Talk to Claude directly via the Anthropic API. Great for questions, brainstorming, and general assistance.</p>
+                <p>Talk to an agent directly, using your own API key. Great for questions, brainstorming, and general assistance.</p>
                 <ol>
                     <li>Open Conjure on Vision Pro</li>
-                    <li>Paste your Anthropic API key</li>
+                    <li>Paste your API key</li>
                     <li>Spawn an agent and start talking</li>
                 </ol>
             </div>
             <div class="mode-card mode-mac">
                 <span class="mode-label">Mac</span>
                 <h3>Conjure Bridge</h3>
-                <p>Connect to your Mac for full Claude Code power — file access, code generation, terminal commands.</p>
+                <p>Connect to the coding agent on your Mac — file access, code generation, terminal commands.</p>
                 <ol>
                     <li><a href="https://github.com/juanca/conjure-releases/releases/latest" style="color: var(--accent);">Download Conjure Bridge</a> and drag to Applications</li>
                     <li>Launch the bridge from Applications</li>
@@ -512,12 +505,14 @@
         </div>
     </div>
 
+    <p class="api-note">Cloud mode requires your own Anthropic API key, and your prompts go to Anthropic's API. Conjure is independent and not affiliated with Anthropic.</p>
+
     <!-- Conjure Bridge -->
     <div class="bridge" id="bridge">
         <div class="bridge-header">
             <span class="hero-badge" style="background: rgba(167, 119, 227, 0.12); color: var(--accent-2); border-color: rgba(167, 119, 227, 0.25);">Coming to the Mac App Store</span>
             <h2>Conjure Bridge</h2>
-            <p>A native macOS companion app that turns your Mac into a secure Claude Code server for Vision Pro.</p>
+            <p>A native macOS companion app that securely connects the coding agent on your Mac to Vision Pro.</p>
         </div>
 
         <div class="bridge-grid">
